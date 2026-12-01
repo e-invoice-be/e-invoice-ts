@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.1.5](https://github.com/e-invoice-be/e-invoice-ts/compare/v2.1.4...v2.1.5) (2026-12-01)
+
+
+### Bug Fixes
+
+* **api:** sync field descriptions with live OpenAPI spec ([111cdfe](https://github.com/e-invoice-be/e-invoice-ts/commit/111cdfe17cd7e2fa7f3721bfc074ce028dc892d4))
+
 ## [2.1.4](https://github.com/e-invoice-be/e-invoice-ts/compare/v2.1.3...v2.1.4) (2026-11-24)
 
 
