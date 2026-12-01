@@ -5,7 +5,6 @@
 
 ### Bug Fixes
 
-* **api:** sync field descriptions with live OpenAPI spec ([e72cfdc](https://github.com/e-invoice-be/e-invoice-ts/commit/e72cfdcdb6c0b362fdcdcbbddba0720ba4d5d10e))
 * **api:** sync field descriptions with live OpenAPI spec ([111cdfe](https://github.com/e-invoice-be/e-invoice-ts/commit/111cdfe17cd7e2fa7f3721bfc074ce028dc892d4))
 
 ## [2.1.4](https://github.com/e-invoice-be/e-invoice-ts/compare/v2.1.3...v2.1.4) (2026-11-24)
