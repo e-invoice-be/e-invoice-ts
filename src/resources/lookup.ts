@@ -333,7 +333,7 @@ export namespace LookupRetrieveResponse {
           transportProfile: string;
 
           /**
-           * Certificate information for a Peppol endpoint.
+           * Certificate information for this endpoint
            */
           certificate?: LookupAPI.Certificate | null;
 

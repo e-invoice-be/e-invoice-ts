@@ -197,7 +197,7 @@ export interface Allowance {
   reason?: string | null;
 
   /**
-   * Allowance reason codes for invoice discounts and charges
+   * The code for the allowance reason.
    */
   reason_code?:
     | '41'
@@ -260,7 +260,7 @@ export interface Charge {
   reason?: string | null;
 
   /**
-   * Charge reason codes for invoice charges and fees
+   * The code for the charge reason.
    */
   reason_code?:
     | 'AA'
@@ -444,9 +444,7 @@ export interface Charge {
     | null;
 
   /**
-   * Duty or tax or fee category codes (Subset of UNCL5305)
-   *
-   * Agency: UN/CEFACT Version: D.16B Subset: OpenPEPPOL
+   * The VAT category code that applies to the charge
    */
   tax_code?: 'AE' | 'E' | 'S' | 'Z' | 'G' | 'O' | 'K' | 'L' | 'M' | 'B' | null;
 
@@ -908,7 +906,7 @@ export namespace DocumentCreate {
     reason?: string | null;
 
     /**
-     * Allowance reason codes for invoice discounts and charges
+     * The code for the allowance reason.
      */
     reason_code?:
       | '41'
@@ -971,7 +969,7 @@ export namespace DocumentCreate {
     reason?: string | null;
 
     /**
-     * Charge reason codes for invoice charges and fees
+     * The code for the charge reason.
      */
     reason_code?:
       | 'AA'
@@ -1155,9 +1153,7 @@ export namespace DocumentCreate {
       | null;
 
     /**
-     * Duty or tax or fee category codes (Subset of UNCL5305)
-     *
-     * Agency: UN/CEFACT Version: D.16B Subset: OpenPEPPOL
+     * The VAT category code that applies to the charge
      */
     tax_code?: 'AE' | 'E' | 'S' | 'Z' | 'G' | 'O' | 'K' | 'L' | 'M' | 'B' | null;
 
@@ -1241,7 +1237,7 @@ export namespace DocumentCreate {
     tax_rate?: number | string | null;
 
     /**
-     * Unit of Measure Codes from UNECERec20 used in Peppol BIS Billing 3.0.
+     * The unit of measure of the line item.
      */
     unit?: DocumentsAPI.UnitOfMeasureCode | null;
 
@@ -1281,7 +1277,7 @@ export namespace DocumentCreate {
       reason?: string | null;
 
       /**
-       * Allowance reason codes for invoice discounts and charges
+       * The code for the allowance reason.
        */
       reason_code?:
         | '41'
@@ -1344,7 +1340,7 @@ export namespace DocumentCreate {
       reason?: string | null;
 
       /**
-       * Charge reason codes for invoice charges and fees
+       * The code for the charge reason.
        */
       reason_code?:
         | 'AA'
@@ -1528,9 +1524,7 @@ export namespace DocumentCreate {
         | null;
 
       /**
-       * Duty or tax or fee category codes (Subset of UNCL5305)
-       *
-       * Agency: UN/CEFACT Version: D.16B Subset: OpenPEPPOL
+       * The VAT category code that applies to the charge
        */
       tax_code?: 'AE' | 'E' | 'S' | 'Z' | 'G' | 'O' | 'K' | 'L' | 'M' | 'B' | null;
 
@@ -2025,7 +2019,7 @@ export namespace DocumentResponse {
     reason?: string | null;
 
     /**
-     * Allowance reason codes for invoice discounts and charges
+     * The code for the allowance reason.
      */
     reason_code?:
       | '41'
@@ -2085,7 +2079,7 @@ export namespace DocumentResponse {
     reason?: string | null;
 
     /**
-     * Charge reason codes for invoice charges and fees
+     * The code for the charge reason.
      */
     reason_code?:
       | 'AA'
@@ -2269,9 +2263,7 @@ export namespace DocumentResponse {
       | null;
 
     /**
-     * Duty or tax or fee category codes (Subset of UNCL5305)
-     *
-     * Agency: UN/CEFACT Version: D.16B Subset: OpenPEPPOL
+     * The VAT category code that applies to the charge
      */
     tax_code?: 'AE' | 'E' | 'S' | 'Z' | 'G' | 'O' | 'K' | 'L' | 'M' | 'B' | null;
 
@@ -2355,7 +2347,7 @@ export namespace DocumentResponse {
     tax_rate?: string | null;
 
     /**
-     * Unit of Measure Codes from UNECERec20 used in Peppol BIS Billing 3.0.
+     * The unit of measure of the line item.
      */
     unit?: DocumentsAPI.UnitOfMeasureCode | null;
 
@@ -5356,7 +5348,7 @@ export namespace DocumentCreateFromPdfResponse {
     tax_rate?: string | null;
 
     /**
-     * Unit of Measure Codes from UNECERec20 used in Peppol BIS Billing 3.0.
+     * The unit of measure of the line item.
      */
     unit?: DocumentsAPI.UnitOfMeasureCode | null;
 
@@ -5848,7 +5840,7 @@ export namespace DocumentCreateParams {
     reason?: string | null;
 
     /**
-     * Allowance reason codes for invoice discounts and charges
+     * The code for the allowance reason.
      */
     reason_code?:
       | '41'
@@ -5911,7 +5903,7 @@ export namespace DocumentCreateParams {
     reason?: string | null;
 
     /**
-     * Charge reason codes for invoice charges and fees
+     * The code for the charge reason.
      */
     reason_code?:
       | 'AA'
@@ -6095,9 +6087,7 @@ export namespace DocumentCreateParams {
       | null;
 
     /**
-     * Duty or tax or fee category codes (Subset of UNCL5305)
-     *
-     * Agency: UN/CEFACT Version: D.16B Subset: OpenPEPPOL
+     * The VAT category code that applies to the charge
      */
     tax_code?: 'AE' | 'E' | 'S' | 'Z' | 'G' | 'O' | 'K' | 'L' | 'M' | 'B' | null;
 
@@ -6181,7 +6171,7 @@ export namespace DocumentCreateParams {
     tax_rate?: number | string | null;
 
     /**
-     * Unit of Measure Codes from UNECERec20 used in Peppol BIS Billing 3.0.
+     * The unit of measure of the line item.
      */
     unit?: DocumentsAPI.UnitOfMeasureCode | null;
 
@@ -6221,7 +6211,7 @@ export namespace DocumentCreateParams {
       reason?: string | null;
 
       /**
-       * Allowance reason codes for invoice discounts and charges
+       * The code for the allowance reason.
        */
       reason_code?:
         | '41'
@@ -6284,7 +6274,7 @@ export namespace DocumentCreateParams {
       reason?: string | null;
 
       /**
-       * Charge reason codes for invoice charges and fees
+       * The code for the charge reason.
        */
       reason_code?:
         | 'AA'
@@ -6468,9 +6458,7 @@ export namespace DocumentCreateParams {
         | null;
 
       /**
-       * Duty or tax or fee category codes (Subset of UNCL5305)
-       *
-       * Agency: UN/CEFACT Version: D.16B Subset: OpenPEPPOL
+       * The VAT category code that applies to the charge
        */
       tax_code?: 'AE' | 'E' | 'S' | 'Z' | 'G' | 'O' | 'K' | 'L' | 'M' | 'B' | null;
 
