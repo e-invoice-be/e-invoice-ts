@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.1.6](https://github.com/e-invoice-be/e-invoice-ts/compare/v2.1.5...v2.1.6) (2026-12-15)
+
+
+### Documentation
+
+* pass the required body in the validateJson example ([5fb9c42](https://github.com/e-invoice-be/e-invoice-ts/commit/5fb9c42cd9b87b7ae0ef85136f50ecabf0c3971b))
+* pass the required body in the validateJson example ([7ad3750](https://github.com/e-invoice-be/e-invoice-ts/commit/7ad3750a3ef5223f3b49db8b4c15c6fe75941933))
+
 ## [2.1.5](https://github.com/e-invoice-be/e-invoice-ts/compare/v2.1.4...v2.1.5) (2026-12-01)
 
 
