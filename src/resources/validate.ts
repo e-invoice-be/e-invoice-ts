@@ -15,7 +15,7 @@ export class Validate extends APIResource {
    * @example
    * ```ts
    * const ublDocumentValidation =
-   *   await client.validate.validateJson();
+   *   await client.validate.validateJson({});
    * ```
    */
   validateJson(
