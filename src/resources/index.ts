@@ -32,6 +32,7 @@ export {
 export {
   Lookup,
   type Certificate,
+  type LookupErrorCode,
   type LookupRetrieveResponse,
   type LookupRetrieveParticipantsResponse,
   type LookupRetrieveParams,

@@ -14,7 +14,7 @@ For example:
 
 \`\`\`
 async function run(client) {
-  const documentResponse = await client.documents.create();
+  const documentResponse = await client.documents.create({});
 
   console.log(documentResponse.id);
 }

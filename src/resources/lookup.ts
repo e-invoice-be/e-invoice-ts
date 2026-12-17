@@ -45,7 +45,28 @@ export interface Certificate {
    * Error message if certificate validation failed
    */
   error?: string | null;
+
+  /**
+   * Stable code of the failure, set whenever `error` is set
+   */
+  errorCode?: LookupErrorCode | null;
 }
+
+/**
+ * Why one part of a Peppol id lookup failed.
+ */
+export type LookupErrorCode =
+  | 'dns_not_found'
+  | 'dns_error'
+  | 'timeout'
+  | 'connect_error'
+  | 'tls_error'
+  | 'blocked_destination'
+  | 'http_error'
+  | 'parse_error'
+  | 'smp_error'
+  | 'certificate_error'
+  | 'internal_error';
 
 /**
  * Response from a Peppol ID lookup operation.
@@ -124,6 +145,11 @@ export namespace LookupRetrieveResponse {
      * Error message if business card lookup failed
      */
     error?: string | null;
+
+    /**
+     * Stable code of the failure, set whenever `error` is set
+     */
+    errorCode?: LookupAPI.LookupErrorCode | null;
   }
 
   export namespace BusinessCard {
@@ -176,6 +202,11 @@ export namespace LookupRetrieveResponse {
      * Error message if the DNS lookup failed
      */
     error?: string | null;
+
+    /**
+     * Stable code of the failure, set whenever `error` is set
+     */
+    errorCode?: LookupAPI.LookupErrorCode | null;
 
     /**
      * DNS lookup method used: 'naptr' (new spec) or 'busdox' (legacy)
@@ -253,6 +284,11 @@ export namespace LookupRetrieveResponse {
      * Error message if service metadata lookup failed
      */
     error?: string | null;
+
+    /**
+     * Stable code of the failure, set whenever `error` is set
+     */
+    errorCode?: LookupAPI.LookupErrorCode | null;
   }
 
   export namespace ServiceMetadata {
@@ -279,6 +315,11 @@ export namespace LookupRetrieveResponse {
        * Error message if endpoint lookup failed
        */
       error?: string | null;
+
+      /**
+       * Stable code of the failure, set whenever `error` is set
+       */
+      errorCode?: LookupAPI.LookupErrorCode | null;
 
       /**
        * List of processes supported by this endpoint
@@ -537,6 +578,7 @@ export interface LookupRetrieveParticipantsParams {
 export declare namespace Lookup {
   export {
     type Certificate as Certificate,
+    type LookupErrorCode as LookupErrorCode,
     type LookupRetrieveResponse as LookupRetrieveResponse,
     type LookupRetrieveParticipantsResponse as LookupRetrieveParticipantsResponse,
     type LookupRetrieveParams as LookupRetrieveParams,
