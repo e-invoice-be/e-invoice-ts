@@ -5,13 +5,11 @@
 
 ### Features
 
-* **api:** add error codes to the Peppol id lookup response ([a652796](https://github.com/e-invoice-be/e-invoice-ts/commit/a652796fb5e4c9d6c499e9a51d85646d45e0d6d7))
 * **api:** add error codes to the Peppol id lookup response ([ee6b2cc](https://github.com/e-invoice-be/e-invoice-ts/commit/ee6b2ccb27104a8747fa50ee9764c63110267959))
 
 
 ### Documentation
 
-* pass the required body in the validateJson example ([5fb9c42](https://github.com/e-invoice-be/e-invoice-ts/commit/5fb9c42cd9b87b7ae0ef85136f50ecabf0c3971b))
 * pass the required body in the validateJson example ([7ad3750](https://github.com/e-invoice-be/e-invoice-ts/commit/7ad3750a3ef5223f3b49db8b4c15c6fe75941933))
 
 ## [2.1.5](https://github.com/e-invoice-be/e-invoice-ts/compare/v2.1.4...v2.1.5) (2026-12-01)
