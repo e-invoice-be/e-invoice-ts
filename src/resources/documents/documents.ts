@@ -30,7 +30,7 @@ export class Documents extends APIResource {
    *
    * @example
    * ```ts
-   * const documentResponse = await client.documents.create();
+   * const documentResponse = await client.documents.create({});
    * ```
    */
   create(params: DocumentCreateParams, options?: RequestOptions): APIPromise<DocumentResponse> {

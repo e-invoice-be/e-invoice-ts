@@ -28,6 +28,7 @@ import {
 import {
   Certificate,
   Lookup,
+  LookupErrorCode,
   LookupRetrieveParams,
   LookupRetrieveParticipantsParams,
   LookupRetrieveParticipantsResponse,
@@ -905,6 +906,7 @@ export declare namespace EInvoice {
   export {
     Lookup as Lookup,
     type Certificate as Certificate,
+    type LookupErrorCode as LookupErrorCode,
     type LookupRetrieveResponse as LookupRetrieveResponse,
     type LookupRetrieveParticipantsResponse as LookupRetrieveParticipantsResponse,
     type LookupRetrieveParams as LookupRetrieveParams,

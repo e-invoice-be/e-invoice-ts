@@ -54,4 +54,18 @@ describe('initMcpServer', () => {
 
     fetchSpy.mockRestore();
   });
+
+  it('documents errorCode in the lookup response', async () => {
+    const server = await newMcpServer();
+    await initMcpServer({ server });
+
+    const result = await docsSearchTool.handler({
+      reqContext: { client: undefined as any },
+      args: { query: 'lookup peppol id', language: 'typescript' },
+    });
+
+    expect((result.content[0] as { text: string }).text).toContain(
+      "errorCode?: 'dns_not_found' | 'dns_error' | 'timeout'",
+    );
+  });
 });
