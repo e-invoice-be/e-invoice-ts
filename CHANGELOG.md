@@ -1,5 +1,17 @@
 # Changelog
 
+## [2.1.6](https://github.com/e-invoice-be/e-invoice-ts/compare/v2.1.5...v2.1.6) (2026-12-24)
+
+
+### Features
+
+* **api:** add error codes to the Peppol id lookup response ([ee6b2cc](https://github.com/e-invoice-be/e-invoice-ts/commit/ee6b2ccb27104a8747fa50ee9764c63110267959))
+
+
+### Documentation
+
+* pass the required body in the validateJson example ([7ad3750](https://github.com/e-invoice-be/e-invoice-ts/commit/7ad3750a3ef5223f3b49db8b4c15c6fe75941933))
+
 ## [2.1.5](https://github.com/e-invoice-be/e-invoice-ts/compare/v2.1.4...v2.1.5) (2026-12-01)
 
 
