@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.1.7](https://github.com/e-invoice-be/e-invoice-ts/compare/v2.1.6...v2.1.7) (2026-12-31)
+
+
+### Documentation
+
+* **mcp:** list the sort_by values and fix the webhooks.update example ([1736716](https://github.com/e-invoice-be/e-invoice-ts/commit/17367162067b89c2b9b4f5a01cc68029a396a90b))
+* **mcp:** list the sort_by values and fix the webhooks.update example ([be1ecc0](https://github.com/e-invoice-be/e-invoice-ts/commit/be1ecc058e9f7e696d8cb05405f3a774caa6f647))
+
 ## [2.1.6](https://github.com/e-invoice-be/e-invoice-ts/compare/v2.1.5...v2.1.6) (2026-12-24)
 
 
